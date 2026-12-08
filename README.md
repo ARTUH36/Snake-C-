@@ -1,3 +1,4 @@
+<img width="568" height="518" alt="video2" src="https://github.com/user-attachments/assets/91af8948-82c4-4969-bebf-29f24c840472" />
 # Snake-C++
 Snake C++ jeu classique (l'un de mes premiers projets dans ce langage)
 
