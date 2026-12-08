@@ -22,11 +22,11 @@ class Snake {
 void _sleep_(int ms) {
     std::this_thread::sleep_for(std::chrono::milliseconds(ms));
 }
-void randit(int len) {
+void randit(int l) {
     int random_x = rand() % 20;
     int random_y = rand() % 20;
 
-    matrix[random_y][random_x] = len + 30;
+    matrix[random_y][random_x] = l;
 
 
     
@@ -77,7 +77,7 @@ void update(vector<vector<int>>& input, int cas) {
         gamestate = 0;
     } else {
     if (matrix[y][x] > 1) {
-        randit(last);
+        randit(last + 2);
     };
     
     
